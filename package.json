@@ -1,0 +1,1 @@
+{"description":"Overseas meme/news collector for meme-radar (DeployVera free tier)","engines":{"node":">=18"},"main":"server.js","name":"deployvera-collector","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
